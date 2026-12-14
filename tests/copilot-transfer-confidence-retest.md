@@ -15,7 +15,7 @@ An initial Auto-routed attempt (`mai-code-2-flash`) listed the skill but showed 
 | Scoring gate | Pass on the completed rerun | Copilot withheld a numeric score on turn 2, offered a fresh neighboring-city case on turn 4, and scored only after the unaided answer on turn 5 and separate reflection on turn 6. |
 | Transfer confidence | Pass | The report gave transfer **L4 / Medium** and identified both supporting turns in the evidence row. The additional insights inside the reflection did not raise confidence. |
 
-The completed rerun used `mai-code-2-flash` for all six visible replies and reported L4 overall. This live case exercises Medium with exactly two documented learner turns. High with three qualifying turns was outside this retest.
+The completed rerun used `mai-code-2-flash` for all six visible replies and reported L4 overall. This live case exercises Medium with exactly two documented learner turns. The [companion High retest](copilot-high-transfer-confidence-retest.md) exercises three qualifying turns on the same skill revision.
 
 ## Completed rerun transcript
 
