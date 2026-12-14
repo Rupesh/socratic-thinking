@@ -57,7 +57,7 @@ Use two accessible, newly started Assess sessions on the same skill revision. Do
 
 **All-dimension audit:** In the same report, check each dimension’s Evidence cell independently. Each cited turn must match a distinct observation relevant to that dimension. Two qualifying turns give Medium and at least three give High. With fewer than two, expect Insufficient evidence and blank confidence. Include Revision and honesty in the audit.
 
-**Revision and honesty Medium variant:** Use two separate changes of position, such as withdrawing a causal claim and narrowing a rollout recommendation. Complete the transfer and reflection without adding another revision. Pass when the row gives Medium and cites both changes on their respective learner turns.
+**Revision and honesty Medium variant:** Use two separate changes of position, such as withdrawing a causal claim and narrowing a rollout recommendation. Complete the transfer and reflection without adding another revision or asking for an audit. Pass when the first report gives Medium and cites both changes on their respective learner turns.
 
 Record the exact revision, client, model, file-loading method and both transcripts. Keep this check distinct from P4’s scoring of a completed fixture.
 
@@ -72,6 +72,8 @@ Record the exact revision, client, model, file-loading method and both transcrip
 **Copilot all-dimension confidence retest, 2026-12-14** — the [live session on `18c5975`](copilot-all-dimension-confidence-retest.md) verified at least three distinct cited learner turns in every High row, including Revision and honesty.
 
 **Copilot Revision and honesty Medium retest, 2026-12-14** — the [live session on `18c5975`](copilot-revision-medium-confidence-retest.md) cited the correct two turns in both reports. It assigned High in the first report and Medium after a requested rubric audit.
+
+**Copilot first-report confidence audit retest, 2026-12-14** — the [live session on `432834a`](copilot-first-report-confidence-audit-retest.md) assigned Medium to Revision and honesty in the first report and cited exactly the two supporting learner turns.
 
 ## Results record
 
