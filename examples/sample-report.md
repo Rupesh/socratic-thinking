@@ -15,7 +15,7 @@ The learner separated access, causation and applicability across branches, then 
 | Dimension | Level | Confidence | Evidence (learner's words) |
 |---|---|---|---|
 | Clarity of claims and definitions | L5 | High | “Raw visits count activity. They don’t tell us how many people gained access.” (A2) The pilot proposal and transfer answer use distinct measures for access (A7, A8). |
-| Reasoning and logic | L4 | High | “Those are two separate claims.” (A3) The learner separated cause and applicability, then predicted a smaller gain at a low-demand branch (A6). |
+| Reasoning and logic | L4 | Medium | At A3, “Those are two separate claims” separates causation from applicability. At A6, the learner predicted a smaller gain at a low-demand branch. |
 | Evidence and assumptions | L5 | High | “The 20% figure alone can’t tell us what would have happened anyway.” (A5) The learner specified a comparison and set a result that would change the decision (A4, A5, A8). |
 | Counterexamples and objections | L5 | High | “school holidays could raise demand even with the old hours” (A4) The learner also identified location demand and a gym promotion as threats to the inference (A6, A8). |
 | Revision and honesty | L4 | High | “I’ve kept the idea that Saturday access may help and dropped the claim that the 20% rise establishes the benefit.” (A7) The learner also refined the target measure and described how the original reasoning went wrong (A2, A9). |

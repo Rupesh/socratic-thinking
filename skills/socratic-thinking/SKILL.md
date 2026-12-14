@@ -84,6 +84,8 @@ Ask one metacognitive question, such as "What did you notice about how you reach
 
 Follow the [mode policy](references/session-modes.md) to decide whether scoring is appropriate. When scoring is expected, read the [grading rubric](references/grading-rubric.md) before preparing the transfer check and apply its evidence thresholds, hint caps and overall calculation. Use the [report template](references/report-template.md) for a scored report. If the rubric's overall threshold is unmet, follow its incomplete-session rules and explain what evidence is missing.
 
+Before sending a scored report, audit every dimension against its own Evidence cell. Two distinct observations cited from separate learner turns give Medium. High requires at least three distinct observations with separate learner-turn citations in that row, including for Revision and honesty.
+
 ## Optional progress and continuity
 
 When the learner asks for a progress map, a spaced review, or to save or resume, follow [progress and continuity](references/progress-continuity.md). Use qualitative signals by default. Keep review and pasted history separate from the evidence used for an active session score.

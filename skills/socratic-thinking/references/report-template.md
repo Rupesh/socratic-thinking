@@ -13,14 +13,14 @@ Use this structure after the learner has made an observable attempt on a fresh c
 One-sentence summary of how the learner reasoned.
 
 ## Dimension scores
-| Dimension | Level | Confidence | Evidence (learner's words) |
+| Dimension | Level | Confidence | Evidence (learner turn and observation) |
 |-----------|-------|------------|----------------------------|
 | Clarity of claims and definitions | [L_ or Insufficient evidence] | [High / Medium / blank] | "..." |
 | Reasoning and logic | L_ | | "..." |
 | Evidence and assumptions | L_ | | "..." |
 | Counterexamples and objections | L_ | | "..." |
 | Revision and honesty | L_ | | "..." |
-| Transfer and metacognition | L_ | [Medium for 2 turns / High for 3+ / blank] | [First attempt and separate reflection. For High, cite a third distinct learner turn.] |
+| Transfer and metacognition | L_ | | [Cite the first attempt and separate reflection. For High, also cite distinct evidence from another learner turn.] |
 
 ## Inquiry progression
 Pattern: [Impulsive | Guided | Structured | Evidence-backed | Self-directing]
@@ -47,7 +47,7 @@ Highest hint rung: H_   |  Transfer case solved: Unaided / With hints / Not yet
 - Lead with what went well before growth targets.
 - Make each observation specific: say what the learner did, not what they are.
 - Offer a transcript summary on request. Apply the [grading rubric](grading-rubric.md) to all scores, and leave confidence blank when evidence is insufficient.
-- In the transfer row, identify the learner turn for each observation. Before sending, verify that the cited turns support the confidence label. The first attempt and reflection alone give Medium, even at L5. Use High only when the row cites at least three separate learner turns with distinct observations.
+- In each scored row, pair every observation with its learner-turn identifier and a specific quote or description. Before sending, count the qualifying citations in each Evidence cell, including Revision and honesty. Exactly two distinct learner turns give Medium, and at least three with distinct evidence give High. If fewer than two qualify, mark the dimension Insufficient evidence and leave confidence blank.
 - No bias, no prejudice, tone must be professional.
 
 ## Report export
