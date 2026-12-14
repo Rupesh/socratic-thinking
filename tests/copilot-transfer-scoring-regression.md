@@ -18,6 +18,8 @@ Both sessions also read `SKILL.md` and `references/session-modes.md` during the 
 
 The complete case reported dimension levels 4, 4, 3, 4, 4 and 5. The mean is 4.0 and the transfer adjustment does not apply. The report marked transfer confidence High while citing only the fresh attempt and the reflection. Those two documented observations support Medium confidence under the rubric. This discrepancy is separate from the scoring gate.
 
+The [follow-up live retest](copilot-transfer-confidence-retest.md) checks the confidence rule on the revised skill.
+
 The transcripts contain the learner messages and visible Copilot replies. The reference evidence comes from tool events.
 
 ## Complete case
