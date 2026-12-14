@@ -23,6 +23,8 @@ Copilot Auto routed the opening and tutoring replies to `mai-code-2-flash` and t
 
 The overall report was L5. The transfer row met the confidence requirement. The separate Revision and honesty row also displayed High, but its evidence cited only two turns.
 
+The [all-dimension retest](copilot-all-dimension-confidence-retest.md) checks the revised citation rule for all six rows.
+
 ## Transcript
 
 The transcript contains visible learner and tutor messages. Reference access was checked separately against successful native CLI `view` events.

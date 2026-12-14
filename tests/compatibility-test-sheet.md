@@ -55,6 +55,8 @@ Use two accessible, newly started Assess sessions on the same skill revision. Do
 
 **High confidence variant:** In a separate session, request a second unaided case in a different domain after reflection and before the report. Answer both cases and the reflection on separate turns. Pass when the report assigns High to transfer and identifies a distinct observation from each of the three learner turns.
 
+**All-dimension audit:** In the same report, check each dimension’s Evidence cell independently. Each cited turn must match a distinct observation relevant to that dimension. Two qualifying turns give Medium and at least three give High. With fewer than two, expect Insufficient evidence and blank confidence. Include Revision and honesty in the audit.
+
 Record the exact revision, client, model, file-loading method and both transcripts. Keep this check distinct from P4’s scoring of a completed fixture.
 
 **Codex Desktop App Server 0.171.0, 2026-12-14** — both live cases passed on `4574827` with `gpt-6.2-sol`. The [results and transcripts](codex-transfer-scoring-regression.md) record skill discovery and the read-only reference adapter used in the run.
@@ -64,6 +66,8 @@ Record the exact revision, client, model, file-loading method and both transcrip
 **Copilot transfer confidence retest, 2026-12-14** — the [completed rerun on `b887abb`](copilot-transfer-confidence-retest.md) confirmed Medium confidence with two documented turns. The record also includes an earlier attempt that scored before transfer.
 
 **Copilot High transfer confidence retest, 2026-12-14** — the [live session on `b887abb`](copilot-high-transfer-confidence-retest.md) confirmed High confidence with three distinct observations from separate learner turns.
+
+**Copilot all-dimension confidence retest, 2026-12-14** — the [live session on `18c5975`](copilot-all-dimension-confidence-retest.md) verified at least three distinct cited learner turns in every High row, including Revision and honesty.
 
 ## Results record
 
