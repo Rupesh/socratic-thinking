@@ -1,0 +1,53 @@
+# Report template
+
+Use this exact structure. Keep it to one screen where possible and write in plain language at the learner's level.
+
+```
+# Thinking Report
+**Topic:** [problem or subject]   **Mode:** [Coach | Interview | Grill | Assess]
+**Learner level:** [Foundation | Secondary | Advanced | Professional]   **Problem difficulty:** [Easy | Moderate | Hard]
+**Date:** [Current Date and Time]
+
+## Overall
+**Level:** L[n] - [name]
+One-sentence summary of how the learner reasoned.
+
+## Dimension scores
+| Dimension | Level | Confidence | Evidence (learner's words) |
+|-----------|-------|------------|----------------------------|
+| Clarity of claims and definitions | L_ | High/Med/Low | "..." |
+| Reasoning and logic | L_ | | "..." |
+| Evidence and assumptions | L_ | | "..." |
+| Counterexamples and objections | L_ | | "..." |
+| Revision and honesty | L_ | | "..." |
+| Transfer and metacognition | L_ | | "..." |
+
+## Inquiry progression
+Pattern: [Impulsive | Guided | Structured | Evidence-backed | Self-directing]
+Phase most often skipped: [felt difficulty | definition | suggestion | reasoning | testing | none]
+
+## Support used
+Highest hint rung: H_   |  Transfer case solved: Unaided / With hints / Not yet
+
+## What went well
+- [specific observation 1]
+- [specific observation 2]
+
+## Growth targets
+1. [dimension] - [specific, actionable suggestion]
+2. [dimension] - [specific, actionable suggestion]
+
+## Next practice
+[One concrete task with a different scenario, matched to the growth targets]
+
+*This report is a snapshot of one session and not a measure of ability.*
+```
+
+## Writing guidance
+- Lead with what went well before growth targets.
+- Make each observation specific: say what the learner did, not what they are.
+- Offer a transcript summary only if the learner or their organisation asks.
+- No bias, no prejudice, tone must be professional.
+
+## Report Download
+- Give user the option to download the report in pdf format
