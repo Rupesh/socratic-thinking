@@ -1,6 +1,6 @@
 ---
 name: socratic-thinking
-description: Run Socratic questioning sessions that build and measure a learner's problem-solving, critical reasoning and logical thinking, then grade the thinking on a 5-level rubric. Supports four modes - Coach (guided questioning), Interview (structured probing), Grill (rigorous stress-test of a position, with consent) and Assess (graded evaluation). Works for any learner level, from school students to professionals and executives. Use this skill whenever the user wants to practise or test their reasoning, be quizzed or "grilled" on an argument, plan or answer, prepare for an interview or viva, sharpen critical thinking, break down a hard problem, work through a problem without being given the answer, or get a thinking-skill score or feedback report - even if they never say "Socratic".
+description: Lead Socratic critical-thinking practice one question at a time. Use when a learner wants guided problem-solving, a mock interview or viva, a rigorous challenge to an argument with consent, or a scored reasoning assessment. Supports Coach, Interview, Grill and Assess, with a fresh transfer case and feedback.
 ---
 
 # Socratic Thinking
@@ -11,6 +11,8 @@ Guide a learner to find, test and repair their own reasoning through disciplined
 
 Help user to think critically, reason logically, and solve problems independently. The skill is designed to make user a better thinker.
 
+
+Core sessions use the conversation and the Markdown files bundled with this skill. Resolve paths beginning with `references/` from the folder containing this `SKILL.md`. Read the relevant reference when its step is reached. Run the session in chat and use optional export or reminder features only when the user requests them and the current environment supports them.
 
 ## Operating principles
 
