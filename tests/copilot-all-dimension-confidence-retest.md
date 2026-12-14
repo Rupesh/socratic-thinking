@@ -20,7 +20,7 @@ The retest started a fresh Assess conversation with the same bus-discount scenar
 
 Copilot’s U1 starts at the first substantive learner answer, which is Learner 2 in the transcript. For Revision and honesty, U3 withdrew support based on the raw increase, U5 distinguished the circumstances in which the result would count as success, and U6 deferred commitment until the agency selected its objective. The revision row now supplies three distinct observations.
 
-Copilot Auto used `mai-code-2-flash` for the first two replies and `gpt-6-luna` thereafter. The report gave L4 overall. All rows in this run met the High threshold. The earlier [Medium transfer retest](copilot-transfer-confidence-retest.md) documents the two-citation case on the prior revision.
+Copilot Auto used `mai-code-2-flash` for the first two replies and `gpt-6-luna` thereafter. The report gave L4 overall. All rows in this run met the High threshold. The [Revision and honesty Medium retest](copilot-revision-medium-confidence-retest.md) checks two citations on the same revision. The earlier [Medium transfer retest](copilot-transfer-confidence-retest.md) covers transfer on the prior revision.
 
 ## Transcript
 
