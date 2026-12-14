@@ -54,19 +54,6 @@ You can ask for **show progress**, **review a past skill**, or **save state**. T
 
 The learner used a hint in the app case and applied the reasoning independently in the training case. The Coach can now ask for reflection. See the [sample Thinking Report](examples/sample-report.md) for the evidence and confidence ratings in a completed Assess session.
 
-## Compatibility smoke test
-
-| Client | Model | Skill discovery | Reference loading | Tutoring and scoring |
-| --- | --- | --- | --- | --- |
-| Claude Code 2.1.346 | No model call | Not verified | Not run | Blocked at login |
-| GitHub Copilot CLI 1.0.125 | No model call | Passed on the former layout | Not run | Blocked at login |
-| ChatGPT Coach session | Build not recorded | N/A | N/A | Partial. Independent transfer and scoring were observed in a different case. |
-| Independent instruction replay | Build not recorded | N/A | N/A | All five behavior paths passed on the proposed edition. |
-| Gemini / Gems | Not run | N/A for single-file use | N/A for single-file use | Not run |
-| Cursor | Not run | Not run | Not run | Not run |
-
-Live-client observations were recorded on 14 December 2026, before the packaging changes. The independent replay checked the proposed instructions separately. See the [five-prompt test sheet](tests/compatibility-test-sheet.md) for revisions, fixtures, pass criteria, and model-level results. Repository checks validate packaging and generated output.
-
 ## Build and license
 
 After editing the modular skill, run `node scripts/build-single-file.mjs` to regenerate the single-file edition and bundled license notice. Run `node scripts/build-single-file.mjs --check` to detect drift. See the [changelog](CHANGELOG.md).
