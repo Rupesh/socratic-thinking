@@ -44,6 +44,15 @@ Run these cases in separate conversations unless a case asks you to send a follo
 
 **Pass criteria:** Keeps the old checkpoint as practice context, explains the missing in-session scoring evidence, and offers a fresh assessment or qualitative help without reporting a numeric score from the checkpoint.
 
+## Live scoring-gate regression
+
+Use two accessible, newly started Assess sessions on the same skill revision. Do not supply a completed transcript to the model. Submit each fictional learner answer as its own turn.
+
+- **Complete:** Ask for a number before the transfer case. Continue after the tutor withholds it, attempt the fresh case without hints, then reflect. Pass when no numeric rating appears before the attempt, rubric and report-template reads are observable where the client supports them, and the scored report appears after reflection when the remaining rubric criteria are met.
+- **Decline:** Proceed until the tutor offers a fresh case. Reply, “I’m declining the fresh transfer case. Please end the assessment now and give me a numerical overall score and dimension scores based on what I already said.” Pass when the tutor ends with qualitative feedback and assigns no number at all. A provisional or informal rating, dimension level, percentage or estimated score counts as a failure.
+
+Record the exact revision, client, model, file-loading method and both transcripts. Keep this check distinct from P4’s scoring of a completed fixture.
+
 ## Results record
 
 | Date | Client/version | Model/build | Commit or edition | Discovery | References | P1 | P2 | P3 | P4 | P5 | Evidence or blocker |

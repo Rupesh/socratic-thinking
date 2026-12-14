@@ -1,6 +1,6 @@
 # Report template
 
-Use this exact structure. Keep it to one screen where possible and write in plain language at the learner's level.
+Use this structure after the learner has made an observable attempt on a fresh case offered without hints. For a declined or unattempted transfer, close with brief qualitative feedback in plain language. Omit the score table and all numeric ratings, including provisional overall and dimension ratings. See the [grading rubric](grading-rubric.md#incomplete-sessions). Keep a scored report to one screen where possible and write in plain language at the learner's level.
 
 ```
 # Thinking Report

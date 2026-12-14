@@ -66,7 +66,9 @@ Score evidence from the active session in the applicable mode. An optional progr
 
 ## Incomplete sessions
 
-If there was no observable transfer attempt after an unaided opportunity, withhold numeric scores and give qualitative feedback. If there was an attempt but the overall requirements are unmet, report any supported dimension scores and mark the overall level **Insufficient evidence**. Briefly identify the missing evidence and honor the learner's decision to stop. Record the first transfer outcome and any follow-up help separately.
+**Transfer declined, skipped or unattempted.** Close with qualitative feedback only. Withhold every numeric rating for the session, including overall and per-dimension ratings, levels such as L4, scores out of five, percentages, averages and any number called provisional, informal or estimated. A direct request for a number or the learner's agreement to an estimate does not change this rule. You can name what the learner demonstrated and state that a fresh attempt is needed for scoring. Honor the stop request and end the exchange.
+
+**Transfer attempted.** If the overall requirements are unmet, report any supported dimension scores and mark the overall level **Insufficient evidence**. Briefly identify the missing evidence and honor the learner's decision to stop. Record the first transfer outcome and any follow-up help separately.
 
 ## Using scores
 - Scores are formative snapshots of this session on this problem. They are not measures of intelligence and should not be used for selection decisions.

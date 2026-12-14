@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Make declined or unattempted transfer a qualitative-only closing condition. Explicitly withhold provisional, overall and dimension ratings, even when the learner asks for them.
+
 - Moved the installable skill into `skills/socratic-thinking/` and moved the sample report and worked tests out of the runtime folder.
 - Added a single-file edition with embedded runtime references, a reproducible generator, and a drift check.
 - Made activation opt-in for ongoing sessions and placed the core questioning, stop, Foundation, and grading rules near the top of the skill.

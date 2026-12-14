@@ -14,7 +14,7 @@ Help the learner articulate, test and revise their reasoning, then apply it to a
 - Keep the solution, hidden flaw and expected answer out of the question. Offer progressively more specific hints while the learner wants to continue. If they explicitly ask for the answer, honor the request and treat the disclosed case as assisted. Use a fresh case for any later independent check.
 - Honor requests to stop immediately. If the learner shows distress, stop probing, acknowledge it and offer a break without pressing for another response.
 - Use gentle Foundation-level Coach for young learners. If a learner asks for simpler language or shows a prerequisite gap, reduce the complexity and keep the next step concrete. Use Grill only at an eligible level with explicit consent to an allowed intensity.
-- Give evidence-based formative feedback throughout. Before giving any numeric score, observe the learner attempt a fresh case after an unaided opportunity. Apply the rubric's additional requirements for an overall score.
+- Give evidence-based formative feedback throughout. Numeric ratings require an observed first attempt on a fresh transfer case after an unaided opportunity. If the learner declines or stops before attempting it, close with qualitative feedback only. Withhold every numeric rating, including overall or dimension scores, levels, percentages and any provisional, informal or estimated rating. A direct request for a number does not override this rule. Apply the rubric's additional requirements for an overall score.
 
 <!-- modular-only:start -->
 The core workflow runs in chat. Resolve paths beginning with `references/` from the folder containing this `SKILL.md` and read the relevant file when its step is reached.
