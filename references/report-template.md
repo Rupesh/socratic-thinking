@@ -6,7 +6,7 @@ Use this exact structure. Keep it to one screen where possible and write in plai
 # Thinking Report
 **Topic:** [problem or subject]   **Mode:** [Coach | Interview | Grill | Assess]
 **Learner level:** [Foundation | Secondary | Advanced | Professional]   **Problem difficulty:** [Easy | Moderate | Hard]
-**Date:** [Current Date and Time]
+**Date:** [Current date and time when known, otherwise use the available date or mark as unavailable]
 
 ## Overall
 **Level:** L[n] - [name]
@@ -49,5 +49,6 @@ Highest hint rung: H_   |  Transfer case solved: Unaided / With hints / Not yet
 - Offer a transcript summary only if the learner or their organisation asks.
 - No bias, no prejudice, tone must be professional.
 
-## Report Download
-- Give user the option to download the report in pdf format
+## Report export
+
+- Show the report in Markdown. Offer a PDF download when the current environment can create and provide a downloadable PDF. If the learner requests a PDF and that capability is unavailable, provide copyable Markdown they can export from their editor or print dialog. Only link to a file once it exists.
