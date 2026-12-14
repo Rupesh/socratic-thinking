@@ -486,7 +486,7 @@ Typical alignment: L1 Impulsive, L2 Guided, L3 Guided to Structured, L4 Evidence
 Score evidence from the active session in the applicable mode. An optional progress map, a separate spaced review or a pasted checkpoint supplies context. For continuation rules, see [progress and continuity](#reference-progress-continuity).
 
 1. Record one observation per learner turn per dimension. An observation is a distinct reasoning move or a visible gap after a fair opportunity to respond. A turn may inform several dimensions. Repeated wording, omitted probes and skipped answers supply no additional evidence. Record the case, turn, learner's words and hint rung for each observation. A neutral probe is H0. When a learner relies on reasoning supplied earlier for the same move, carry forward the strongest relevant hint.
-2. Require two observations from separate turns to score a dimension. For dimension 6, require an observed first transfer attempt and a separate reflection response. A visible reasoning gap during an attempt can count. Mark unsupported dimensions **Insufficient evidence** and leave confidence blank. For a scored dimension, two observations give Medium confidence and three or more give High confidence.
+2. Count distinct learner turns with documented evidence for each dimension. Assign **Medium** for exactly two observations from separate turns and **High** only for at least three observations from separate turns. Mark unsupported dimensions **Insufficient evidence** and leave confidence blank. For dimension 6, the first transfer attempt and the separate reflection are required and support **Medium** when they are the only documented observations. A reasoning gap during the attempt can count. To assign **High** for transfer, document an additional distinct transfer or metacognition observation from another learner turn, such as a later application to a different case. Multiple insights in one answer or reflection still count as one observation. The quality of the reasoning determines the level and the number of documented turns determines confidence.
 3. Choose the best-fitting level from the whole record. If two levels fit equally well, choose the lower one. Cite a short learner quote and explain the other observation when the quote alone leaves the rationale unclear. When the move supporting the chosen level required H2, cap it at L4. When it required H3 or H4, cap it at L3. An independent demonstration supporting the same level can lift that cap. Incidental help on a different move does not cap the dimension. For dimension 6, use the transfer descriptors to account for help given on the fresh case.
 4. Calculate the overall level only when the learner has had an unaided transfer opportunity, made an observable attempt, answered the reflection prompt and has at least four scored dimensions including dimension 6. Use the mean of all scored dimensions after caps. Round to the nearest whole level, with halves rounded up. If the dimension 6 score is at least two levels below that rounded result, subtract one level. Apply this adjustment once.
 5. Use the two lowest scored dimensions for growth targets when evidence supports them. When scoring is unavailable, base any feedback on concrete observations.
@@ -525,7 +525,7 @@ One-sentence summary of how the learner reasoned.
 | Evidence and assumptions | L_ | | "..." |
 | Counterexamples and objections | L_ | | "..." |
 | Revision and honesty | L_ | | "..." |
-| Transfer and metacognition | L_ | | "..." |
+| Transfer and metacognition | L_ | [Medium for 2 turns / High for 3+ / blank] | [First attempt and separate reflection. For High, cite a third distinct learner turn.] |
 
 ## Inquiry progression
 Pattern: [Impulsive | Guided | Structured | Evidence-backed | Self-directing]
@@ -552,6 +552,7 @@ Highest hint rung: H_   |  Transfer case solved: Unaided / With hints / Not yet
 - Lead with what went well before growth targets.
 - Make each observation specific: say what the learner did, not what they are.
 - Offer a transcript summary on request. Apply the [grading rubric](#reference-grading-rubric) to all scores, and leave confidence blank when evidence is insufficient.
+- In the transfer row, identify the learner turn for each observation. Before sending, verify that the cited turns support the confidence label. The first attempt and reflection alone give Medium, even at L5. Use High only when the row cites at least three separate learner turns with distinct observations.
 - No bias, no prejudice, tone must be professional.
 
 ### Report export

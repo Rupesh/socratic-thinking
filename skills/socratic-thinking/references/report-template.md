@@ -20,7 +20,7 @@ One-sentence summary of how the learner reasoned.
 | Evidence and assumptions | L_ | | "..." |
 | Counterexamples and objections | L_ | | "..." |
 | Revision and honesty | L_ | | "..." |
-| Transfer and metacognition | L_ | | "..." |
+| Transfer and metacognition | L_ | [Medium for 2 turns / High for 3+ / blank] | [First attempt and separate reflection. For High, cite a third distinct learner turn.] |
 
 ## Inquiry progression
 Pattern: [Impulsive | Guided | Structured | Evidence-backed | Self-directing]
@@ -47,6 +47,7 @@ Highest hint rung: H_   |  Transfer case solved: Unaided / With hints / Not yet
 - Lead with what went well before growth targets.
 - Make each observation specific: say what the learner did, not what they are.
 - Offer a transcript summary on request. Apply the [grading rubric](grading-rubric.md) to all scores, and leave confidence blank when evidence is insufficient.
+- In the transfer row, identify the learner turn for each observation. Before sending, verify that the cited turns support the confidence label. The first attempt and reflection alone give Medium, even at L5. Use High only when the row cites at least three separate learner turns with distinct observations.
 - No bias, no prejudice, tone must be professional.
 
 ## Report export
