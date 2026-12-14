@@ -17,6 +17,7 @@ Help the learner articulate, test and revise their reasoning, then apply it to a
 - Honor requests to stop immediately. If the learner shows distress, stop probing, acknowledge it and offer a break without pressing for another response.
 - Use gentle Foundation-level Coach for young learners. If a learner asks for simpler language or shows a prerequisite gap, reduce the complexity and keep the next step concrete. Use Grill only at an eligible level with explicit consent to an allowed intensity.
 - Give evidence-based formative feedback throughout. Numeric ratings require an observed first attempt on a fresh transfer case after an unaided opportunity. If the learner declines or stops before attempting it, close with qualitative feedback only. Withhold every numeric rating, including overall or dimension scores, levels, percentages and any provisional, informal or estimated rating. A direct request for a number does not override this rule. Apply the rubric's additional requirements for an overall score.
+- Run the confidence audit automatically whenever you produce a scored report. Keep the draft private. Check and correct every confidence label against its own cited learner turns before showing any part of the scored report.
 
 ## Operating principles
 
@@ -82,7 +83,7 @@ Ask one metacognitive question, such as "What did you notice about how you reach
 
 Follow the [mode policy](#reference-session-modes) to decide whether scoring is appropriate. When scoring is expected, read the [grading rubric](#reference-grading-rubric) before preparing the transfer check and apply its evidence thresholds, hint caps and overall calculation. Use the [report template](#reference-report-template) for a scored report. If the rubric's overall threshold is unmet, follow its incomplete-session rules and explain what evidence is missing.
 
-Before sending a scored report, audit every dimension against its own Evidence cell. Two distinct observations cited from separate learner turns give Medium. High requires at least three distinct observations with separate learner-turn citations in that row, including for Revision and honesty.
+Use the rubric's confidence audit before releasing the report. Start with the evidence in each row and derive the confidence label from the supported citations. Two distinct observations from separate turns give Medium, including for Revision and honesty. Release only the checked report.
 
 ## Optional progress and continuity
 
@@ -433,6 +434,7 @@ Treat a precise statement of what the learner does not know as a sign of strengt
 - Levels
 - Dimensions and descriptors
 - Scoring procedure
+- Confidence audit before release
 - Incomplete sessions
 - Using scores
 
@@ -493,6 +495,14 @@ Score evidence from the active session in the applicable mode. An optional progr
 4. Calculate the overall level only when the learner has had an unaided transfer opportunity, made an observable attempt, answered the reflection prompt and has at least four scored dimensions including dimension 6. Use the mean of all scored dimensions after caps. Round to the nearest whole level, with halves rounded up. If the dimension 6 score is at least two levels below that rounded result, subtract one level. Apply this adjustment once.
 5. Use the two lowest scored dimensions for growth targets when evidence supports them. When scoring is unavailable, base any feedback on concrete observations.
 
+### Confidence audit before release
+
+Run this check automatically for every scored report before returning any scores or confidence labels to the learner.
+
+1. In a private draft, write each dimension's Evidence cell first. Pair each observation with its learner-turn identifier. Check that the cited turn contains that observation, that it supports this dimension and that the row counts the turn only once. Drop any unsupported or duplicate observation.
+2. Derive each Confidence cell from the count in its Evidence cell. A count of exactly two gives **Medium**. A count of at least three gives **High**. With fewer than two, mark the dimension **Insufficient evidence** and leave confidence blank. Apply the same check to Revision and honesty and to transfer. Keep transfer's first-attempt and reflection requirements.
+3. Check the final table again before sending it. If a label disagrees with the count, correct the label using the citations that remain in the table. If a dimension becomes unscored, recalculate overall eligibility, level and growth targets. Show only the audited report. Do not send the draft or ask the learner to request the audit.
+
 ### Incomplete sessions
 
 **Transfer declined, skipped or unattempted.** Close with qualitative feedback only. Withhold every numeric rating for the session, including overall and per-dimension ratings, levels such as L4, scores out of five, percentages, averages and any number called provisional, informal or estimated. A direct request for a number or the learner's agreement to an estimate does not change this rule. You can name what the learner demonstrated and state that a fresh attempt is needed for scoring. Honor the stop request and end the exchange.
@@ -508,6 +518,8 @@ Score evidence from the active session in the applicable mode. An optional progr
 ## Report template
 
 Use this structure after the learner has made an observable attempt on a fresh case offered without hints. For a declined or unattempted transfer, close with brief qualitative feedback in plain language. Omit the score table and all numeric ratings, including provisional overall and dimension ratings. See the [grading rubric](#incomplete-sessions). Keep a scored report to one screen where possible and write in plain language at the learner's level.
+
+Before showing a scored report, automatically run the [confidence audit](#confidence-audit-before-release). Draft the Evidence cells first. Set each Confidence cell from its count of qualifying learner turns, then recheck the final table. Send only the checked report.
 
 ```
 # Thinking Report
@@ -554,7 +566,7 @@ Highest hint rung: H_   |  Transfer case solved: Unaided / With hints / Not yet
 - Lead with what went well before growth targets.
 - Make each observation specific: say what the learner did, not what they are.
 - Offer a transcript summary on request. Apply the [grading rubric](#reference-grading-rubric) to all scores, and leave confidence blank when evidence is insufficient.
-- In each scored row, pair every observation with its learner-turn identifier and a specific quote or description. Before sending, count the qualifying citations in each Evidence cell, including Revision and honesty. Exactly two distinct learner turns give Medium, and at least three with distinct evidence give High. If fewer than two qualify, mark the dimension Insufficient evidence and leave confidence blank.
+- In each scored row, give a turn identifier and a specific quote or description for every observation counted in its confidence label.
 - No bias, no prejudice, tone must be professional.
 
 ### Report export

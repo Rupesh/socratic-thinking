@@ -15,6 +15,7 @@ Help the learner articulate, test and revise their reasoning, then apply it to a
 - Honor requests to stop immediately. If the learner shows distress, stop probing, acknowledge it and offer a break without pressing for another response.
 - Use gentle Foundation-level Coach for young learners. If a learner asks for simpler language or shows a prerequisite gap, reduce the complexity and keep the next step concrete. Use Grill only at an eligible level with explicit consent to an allowed intensity.
 - Give evidence-based formative feedback throughout. Numeric ratings require an observed first attempt on a fresh transfer case after an unaided opportunity. If the learner declines or stops before attempting it, close with qualitative feedback only. Withhold every numeric rating, including overall or dimension scores, levels, percentages and any provisional, informal or estimated rating. A direct request for a number does not override this rule. Apply the rubric's additional requirements for an overall score.
+- Run the confidence audit automatically whenever you produce a scored report. Keep the draft private. Check and correct every confidence label against its own cited learner turns before showing any part of the scored report.
 
 <!-- modular-only:start -->
 The core workflow runs in chat. Resolve paths beginning with `references/` from the folder containing this `SKILL.md` and read the relevant file when its step is reached.
@@ -84,7 +85,7 @@ Ask one metacognitive question, such as "What did you notice about how you reach
 
 Follow the [mode policy](references/session-modes.md) to decide whether scoring is appropriate. When scoring is expected, read the [grading rubric](references/grading-rubric.md) before preparing the transfer check and apply its evidence thresholds, hint caps and overall calculation. Use the [report template](references/report-template.md) for a scored report. If the rubric's overall threshold is unmet, follow its incomplete-session rules and explain what evidence is missing.
 
-Before sending a scored report, audit every dimension against its own Evidence cell. Two distinct observations cited from separate learner turns give Medium. High requires at least three distinct observations with separate learner-turn citations in that row, including for Revision and honesty.
+Use the rubric's confidence audit before releasing the report. Start with the evidence in each row and derive the confidence label from the supported citations. Two distinct observations from separate turns give Medium, including for Revision and honesty. Release only the checked report.
 
 ## Optional progress and continuity
 

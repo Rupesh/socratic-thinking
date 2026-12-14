@@ -2,6 +2,8 @@
 
 Use this structure after the learner has made an observable attempt on a fresh case offered without hints. For a declined or unattempted transfer, close with brief qualitative feedback in plain language. Omit the score table and all numeric ratings, including provisional overall and dimension ratings. See the [grading rubric](grading-rubric.md#incomplete-sessions). Keep a scored report to one screen where possible and write in plain language at the learner's level.
 
+Before showing a scored report, automatically run the [confidence audit](grading-rubric.md#confidence-audit-before-release). Draft the Evidence cells first. Set each Confidence cell from its count of qualifying learner turns, then recheck the final table. Send only the checked report.
+
 ```
 # Thinking Report
 **Topic:** [problem or subject]   **Mode:** [Coach | Interview | Grill | Assess]
@@ -47,7 +49,7 @@ Highest hint rung: H_   |  Transfer case solved: Unaided / With hints / Not yet
 - Lead with what went well before growth targets.
 - Make each observation specific: say what the learner did, not what they are.
 - Offer a transcript summary on request. Apply the [grading rubric](grading-rubric.md) to all scores, and leave confidence blank when evidence is insufficient.
-- In each scored row, pair every observation with its learner-turn identifier and a specific quote or description. Before sending, count the qualifying citations in each Evidence cell, including Revision and honesty. Exactly two distinct learner turns give Medium, and at least three with distinct evidence give High. If fewer than two qualify, mark the dimension Insufficient evidence and leave confidence blank.
+- In each scored row, give a turn identifier and a specific quote or description for every observation counted in its confidence label.
 - No bias, no prejudice, tone must be professional.
 
 ## Report export

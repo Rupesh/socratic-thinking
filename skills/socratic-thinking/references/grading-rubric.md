@@ -4,6 +4,7 @@
 - Levels
 - Dimensions and descriptors
 - Scoring procedure
+- Confidence audit before release
 - Incomplete sessions
 - Using scores
 
@@ -63,6 +64,14 @@ Score evidence from the active session in the applicable mode. An optional progr
 3. Choose the best-fitting level from the whole record. If two levels fit equally well, choose the lower one. Cite a short learner quote and explain the other observation when the quote alone leaves the rationale unclear. When the move supporting the chosen level required H2, cap it at L4. When it required H3 or H4, cap it at L3. An independent demonstration supporting the same level can lift that cap. Incidental help on a different move does not cap the dimension. For dimension 6, use the transfer descriptors to account for help given on the fresh case.
 4. Calculate the overall level only when the learner has had an unaided transfer opportunity, made an observable attempt, answered the reflection prompt and has at least four scored dimensions including dimension 6. Use the mean of all scored dimensions after caps. Round to the nearest whole level, with halves rounded up. If the dimension 6 score is at least two levels below that rounded result, subtract one level. Apply this adjustment once.
 5. Use the two lowest scored dimensions for growth targets when evidence supports them. When scoring is unavailable, base any feedback on concrete observations.
+
+## Confidence audit before release
+
+Run this check automatically for every scored report before returning any scores or confidence labels to the learner.
+
+1. In a private draft, write each dimension's Evidence cell first. Pair each observation with its learner-turn identifier. Check that the cited turn contains that observation, that it supports this dimension and that the row counts the turn only once. Drop any unsupported or duplicate observation.
+2. Derive each Confidence cell from the count in its Evidence cell. A count of exactly two gives **Medium**. A count of at least three gives **High**. With fewer than two, mark the dimension **Insufficient evidence** and leave confidence blank. Apply the same check to Revision and honesty and to transfer. Keep transfer's first-attempt and reflection requirements.
+3. Check the final table again before sending it. If a label disagrees with the count, correct the label using the citations that remain in the table. If a dimension becomes unscored, recalculate overall eligibility, level and growth targets. Show only the audited report. Do not send the draft or ask the learner to request the audit.
 
 ## Incomplete sessions
 
