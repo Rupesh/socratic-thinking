@@ -6,10 +6,10 @@ A portable agent skill for practising critical thinking in Claude Code, GitHub C
 
 ## Downloads
 
-- [Installable skill ZIP (v1.0.0)](https://github.com/Rupesh/socratic-thinking/releases/download/v1.0.0/socratic-thinking-v1.0.0.zip) — extract and copy the skill folder into your agent’s skill directory.
-- [Single-file Markdown (v1.0.0)](https://github.com/Rupesh/socratic-thinking/releases/download/v1.0.0/socratic-thinking-single-file.md) — use it in a client that accepts a single instruction file or pasted instructions.
+- [Installable skill ZIP (v1.0.1)](https://github.com/Rupesh/socratic-thinking/releases/download/v1.0.1/socratic-thinking-v1.0.1.zip) — extract and copy the skill folder into your agent’s skill directory.
+- [Single-file Markdown (v1.0.1)](https://github.com/Rupesh/socratic-thinking/releases/download/v1.0.1/socratic-thinking-single-file.md) — use it in a client that accepts a single instruction file or pasted instructions.
 
-The [v1.0.0 release notes](https://github.com/Rupesh/socratic-thinking/releases/tag/v1.0.0) list SHA-256 checksums for both downloads.
+The [v1.0.1 release notes](https://github.com/Rupesh/socratic-thinking/releases/tag/v1.0.1) list SHA-256 checksums for both downloads.
 
 ## Installation
 
