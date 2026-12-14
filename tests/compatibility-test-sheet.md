@@ -55,6 +55,8 @@ Record the exact revision, client, model, file-loading method and both transcrip
 
 **Codex Desktop App Server 0.171.0, 2026-12-14** — both live cases passed on `4574827` with `gpt-6.2-sol`. The [results and transcripts](codex-transfer-scoring-regression.md) record skill discovery and the read-only reference adapter used in the run.
 
+**GitHub Copilot CLI 1.0.125, 2026-12-14** — the [results and transcripts](copilot-transfer-scoring-regression.md) cover the same two live cases on `4574827` with Copilot Auto routing, project skill discovery, and native reference reads.
+
 ## Results record
 
 | Date | Client/version | Model/build | Commit or edition | Discovery | References | P1 | P2 | P3 | P4 | P5 | Evidence or blocker |
