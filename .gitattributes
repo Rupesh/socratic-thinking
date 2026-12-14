@@ -1,2 +1,2 @@
 # Count the skill instructions and reference Markdown in GitHub language statistics.
-*.md linguist-detectable -linguist-documentation
+*.md linguist-language=Markdown linguist-detectable -linguist-documentation
