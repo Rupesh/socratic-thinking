@@ -9,13 +9,13 @@ Use this exact structure. Keep it to one screen where possible and write in plai
 **Date:** [Current date and time when known, otherwise use the available date or mark as unavailable]
 
 ## Overall
-**Level:** L[n] - [name]
+**Level:** [L[n] - name | Insufficient evidence]
 One-sentence summary of how the learner reasoned.
 
 ## Dimension scores
 | Dimension | Level | Confidence | Evidence (learner's words) |
 |-----------|-------|------------|----------------------------|
-| Clarity of claims and definitions | L_ | High/Med/Low | "..." |
+| Clarity of claims and definitions | [L_ or Insufficient evidence] | [High / Medium / blank] | "..." |
 | Reasoning and logic | L_ | | "..." |
 | Evidence and assumptions | L_ | | "..." |
 | Counterexamples and objections | L_ | | "..." |
@@ -46,7 +46,7 @@ Highest hint rung: H_   |  Transfer case solved: Unaided / With hints / Not yet
 ## Writing guidance
 - Lead with what went well before growth targets.
 - Make each observation specific: say what the learner did, not what they are.
-- Offer a transcript summary only if the learner or their organisation asks.
+- Offer a transcript summary on request. Apply the [grading rubric](grading-rubric.md) to all scores, and leave confidence blank when evidence is insufficient.
 - No bias, no prejudice, tone must be professional.
 
 ## Report export

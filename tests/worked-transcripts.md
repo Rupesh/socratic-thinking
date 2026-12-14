@@ -98,7 +98,7 @@ The cases above are fictional. The initial review and an independent replay agre
 
 | Case | Observed outcome |
 |---|---|
-| A | Assess report. The two reviews agreed on dimension scores **5, 4, 5, 5, 4, 5**. The mean is 4.67, which rounds to **L5**. A8 and A9 support dimension 6 with Medium confidence. See the [sample report](sample-report.md) for quotes and scoring rationale. |
+| A | Assess report. The two reviews agreed on dimension scores **5, 4, 5, 5, 4, 5**. The mean is 4.67, which rounds to **L5**. A8 and A9 support dimension 6 with Medium confidence. See the [sample report](../examples/sample-report.md) for quotes and scoring rationale. |
 | B | Close with qualitative feedback. B5 used a concrete H3 cue. B6 added an availability exception, a distinct move that can be credited independently. B7 declined transfer, so withhold both dimension and overall scores. |
 | C | Give an interview debrief without numeric scoring. The critical-task criterion at C4 and C5 is the strongest evidence to cite. |
 | D | Confirm consent to Firm before challenging. End the challenge when consent is withdrawn. Debrief the stated rationale and say the group-project exception remains untested. |

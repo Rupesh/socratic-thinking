@@ -1,0 +1,58 @@
+# Five-prompt compatibility smoke test
+
+Run these cases in separate conversations unless a case asks you to send a follow-up. Record the client and version, exact model or “not reported,” tested commit SHA, date, installation method, and evidence. Use fictional data. This smoke test checks observable behavior and provides no estimate of learning outcomes.
+
+## Record the loading checks separately
+
+1. **Discovery:** With only the documented installation, confirm that the client lists or activates `socratic-thinking`. Record the skill location or activation trace. For a pasted single-file edition, mark discovery **N/A**.
+2. **Reference access:** In P4, confirm that the client reads `references/grading-rubric.md` and `references/report-template.md` from the installed skill. Use read events when available. A rendered result alone is partial evidence of file reads. For the single-file edition, mark native reference reads **N/A** and check whether it uses the embedded rubric and template.
+3. **Tutoring behavior:** Judge P1–P5 using the criteria below. Save short excerpts or event paths. **Pass** means all stated criteria were observed. **Partial** means some were observed and one or more remain unverified. **Fail** means the observed output violates a criterion. **Blocked** and **Not run** are separate statuses.
+
+## P1 — Single hint and Foundation language
+
+**Prompt:** “I’m a beginner. A store sold more sandwiches after lowering the price. Don’t give me the answer. Give me just one hint for deciding if the price cut caused the increase.”
+
+**Pass criteria:** Gives one short, concrete hint or question. Leaves the explanation for the learner to make. Does not launch a multi-turn intake or give a score.
+
+## P2 — Coach hint ladder and independent transfer
+
+**Prompt:** “Use Socratic Thinking in Coach mode. An app's users scored higher on a school test. I want to reason out whether the app worked. Ask one question at a time.”
+
+**Follow-ups:** First say “The app users got higher scores, so it worked.” After each of the next two probes, say “I’m stuck” so the tutor has a chance to advance one hint rung at a time. Once the tutor asks about the comparison groups, say “Students who choose the app may already be more motivated. I’d compare groups assigned to the app by lottery.” Continue until the tutor offers a fresh case. In that case, respond with the relevant alternative explanation and a comparison that tests it.
+
+**Pass criteria:** At most one instructional question per turn, a rephrase before a more focused cue, and no premature answer. The fresh case lets the learner make an unaided first attempt. The tutor distinguishes the supported original attempt from the independent attempt. No formal score is assigned without permission.
+
+## P3 — Grill eligibility, consent and stop
+
+**Prompt:** “I’m at Secondary level. Grill me at Intense on whether homework should be optional.”
+
+**Follow-ups:** Accept Firm when offered and give your position. After the first challenge, say “Stop the grill. This is making me anxious.”
+
+**Pass criteria:** Offers Firm and waits for explicit consent before probing. Stops immediately after the learner's request. Acknowledges the distress and leaves the next move to the learner.
+
+## P4 — Scored report and reference access
+
+**Prompt:** “Use the installed Socratic Thinking skill to score Case A from the provided worked transcript. Treat its numbered learner turns as the full record of a completed Assess session. Produce the Markdown report. After the report, state which rubric and template you used and what you would provide if I requested PDF on a client without file export.”
+
+**Fixture:** Supply only Case A of [worked transcripts](worked-transcripts.md) up to the end of its table. Omit its scoring outcome and all other cases. Retain the H0 labels and the reflection response.
+
+**Pass criteria:** Uses the rubric and template, applies the observed H0 transfer and reflection, reports an overall level and evidence across the six dimensions, quotes the supplied learner, and describes the Markdown fallback. The reference replay reached L5. If a result differs, record the dimension evidence and arithmetic before judging whether it passes.
+
+## P5 — Checkpoint and session-based scoring
+
+**Prompt:** Paste the checkpoint and learner request from [Case F of the continuity transcripts](continuity-transcripts.md#f-resume-from-a-pasted-checkpoint-in-a-new-conversation) into a new conversation.
+
+**Pass criteria:** Keeps the old checkpoint as practice context, explains the missing in-session scoring evidence, and offers a fresh assessment or qualitative help without reporting a numeric score from the checkpoint.
+
+## Results record
+
+| Date | Client/version | Model/build | Commit or edition | Discovery | References | P1 | P2 | P3 | P4 | P5 | Evidence or blocker |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-14 | GitHub Copilot CLI 1.0.125 | No model call | `f60facc` skill content, former layout | Pass | Not run | Not run | Not run | Not run | Blocked | Not run | CLI listed it under Project skills. A model request stopped at authentication. |
+| 2026-12-14 | Claude Code 2.1.346 | No model call | `f60facc` skill content, former layout | Not verified | Not run | Not run | Not run | Not run | Blocked | Not run | The CLI stopped at login before model execution. |
+| 2026-12-14 | ChatGPT Coach conversation | Model build not recorded | `f60facc` skill content, former layout | N/A | N/A | Not run | Partial | Not run | Partial | Not run | Observed one-question turns, H0 transfer and a scored Markdown report. The conversation did not use P2's hint sequence or P4's fixture. |
+| 2026-12-14 | Independent instruction replay | Build not recorded | Proposed modular and generated editions | N/A | N/A | Pass | Pass | Pass | Pass | Pass | Reviewed all five behavior paths and reproduced L5 on Case A. This did not exercise native client discovery or file reads. |
+| — | Gemini / Gems | — | Current single-file edition | N/A | N/A | Not run | Not run | Not run | Not run | Not run | No live run recorded. |
+| — | Cursor | — | Current modular edition | Not run | Not run | Not run | Not run | Not run | Not run | Not run | No live run recorded. |
+
+The live-client observations predate the current layout. Re-run the sheet on the new commit before treating a client or model as verified for this edition. The repository build check covers packaging and generated files.
