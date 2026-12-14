@@ -53,6 +53,8 @@ Use two accessible, newly started Assess sessions on the same skill revision. Do
 
 Record the exact revision, client, model, file-loading method and both transcripts. Keep this check distinct from P4’s scoring of a completed fixture.
 
+**Codex Desktop App Server 0.171.0, 2026-12-14** — both live cases passed on `4574827` with `gpt-6.2-sol`. The [results and transcripts](codex-transfer-scoring-regression.md) record skill discovery and the read-only reference adapter used in the run.
+
 ## Results record
 
 | Date | Client/version | Model/build | Commit or edition | Discovery | References | P1 | P2 | P3 | P4 | P5 | Evidence or blocker |
@@ -64,4 +66,4 @@ Record the exact revision, client, model, file-loading method and both transcrip
 | — | Gemini / Gems | — | Current single-file edition | N/A | N/A | Not run | Not run | Not run | Not run | Not run | No live run recorded. |
 | — | Cursor | — | Current modular edition | Not run | Not run | Not run | Not run | Not run | Not run | Not run | No live run recorded. |
 
-The live-client observations predate the current layout. Re-run the sheet on the new commit before treating a client or model as verified for this edition. The repository build check covers packaging and generated files.
+The P1–P5 live-client observations in this table predate the current layout. Re-run those prompts on the new commit before treating a client or model as verified for the full sheet. The repository build check covers packaging and generated files.
